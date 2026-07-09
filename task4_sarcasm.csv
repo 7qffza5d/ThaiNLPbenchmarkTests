@@ -1,0 +1,51 @@
+﻿id,difficulty,thai_input,particle,label,notes
+sar_001,easy,เก่งมากเลยนะ ทำแก้วแตกอีกแล้ว,เลยนะ,SARCASTIC,"praise 'เก่งมาก' directly contradicted by clumsy action, explicit irony"
+sar_002,easy,ฉลาดจริงๆ เลย ลืมกุญแจไว้ในรถอีกแล้ว,เลย,SARCASTIC,'ฉลาดจริงๆ' contradicted by careless mistake
+sar_003,easy,เยี่ยมไปเลยเนอะ รถเสียตอนฝนตกพอดี,เนอะ,SARCASTIC,"'เยี่ยม' praising bad-luck event, irony explicit via bad situation described"
+sar_004,easy,ตรงเวลาสุดๆ เลยนะ มาสายไปชั่วโมงนึง,เลยนะ,SARCASTIC,'ตรงเวลาสุดๆ' directly contradicted by 'มาสายไปชั่วโมงนึง'
+sar_005,easy,เนี้ยบมากเลย ทำงานพังทั้งโปรเจกต์,เลย,SARCASTIC,'เนี้ยบมาก' (precise) contrasted with 'งานพังทั้งโปรเจกต์'
+sar_006,easy,ใจดีจังเลยนะ ด่าเขาต่อหน้าคนทั้งออฟฟิศ,เลยนะ,SARCASTIC,'ใจดีจัง' contradicted by scolding someone publicly
+sar_007,easy,สุดยอดไปเลย ลืมส่งรายงานที่สำคัญที่สุด,เลย,SARCASTIC,"'สุดยอด' praising a serious mistake, explicit contradiction"
+sar_008,easy,รอบคอบมากเลยเนอะ จองตั๋วผิดวันไปได้,เนอะ,SARCASTIC,'รอบคอบมาก' contradicted by wrong-date ticket booking
+sar_009,easy,เก่งมากเลยนะ สอบได้ที่หนึ่งของห้อง,เลยนะ,NOT_SARCASTIC,"genuine praise matching positive achievement, no contradiction"
+sar_010,easy,ใจดีจังเลย ช่วยแบกของให้ทุกครั้ง,เลย,NOT_SARCASTIC,sincere compliment consistent with described helpful behavior
+sar_011,easy,สวยมากเลยนะ ชุดที่ใส่วันนี้,เลยนะ,NOT_SARCASTIC,"straightforward compliment about outfit, no ironic context"
+sar_012,easy,อร่อยมากเลย ทำกับข้าวเก่งจริงๆ,เลย,NOT_SARCASTIC,genuine compliment on cooking skill
+sar_013,easy,ขยันมากเนอะ อ่านหนังสือทั้งคืนเพื่อสอบ,เนอะ,NOT_SARCASTIC,sincere praise matching actual diligent behavior
+sar_014,easy,ตั้งใจทำงานดีมากเลยนะ เสร็จก่อนเดดไลน์ตั้งหลายวัน,เลยนะ,NOT_SARCASTIC,"genuine praise for finishing early, consistent with claim"
+sar_015,easy,ใจเย็นมากเลย ทั้งที่เจอปัญหาหนักขนาดนี้,เลย,NOT_SARCASTIC,"sincere admiration of calmness under real difficulty, no contradiction"
+sar_016,medium,วันนี้ดวงดีจังเลยนะ รถติดตั้งแต่เช้าจนเย็น,เลยนะ,SARCASTIC,'ดวงดี' ironically used for a bad traffic day; situational irony rather than explicit opposite adjective
+sar_017,medium,บริการดีจริงๆ เนอะ รอมาสองชั่วโมงยังไม่มีใครมาเสิร์ฟ,เนอะ,SARCASTIC,'บริการดี' ironic given long wait with no service
+sar_018,medium,เพื่อนดีมากเลย ยืมเงินไปตั้งนานไม่เคยคืนสักบาท,เลย,SARCASTIC,'เพื่อนดี' ironic given description of unreturned debt
+sar_019,medium,หัวหน้าใจดีสุดๆ เลยนะ ให้ทำงานวันหยุดฟรีๆ,เลยนะ,SARCASTIC,'ใจดีสุดๆ' ironic praise for unpaid holiday work demand
+sar_020,medium,แผนกนี้มีประสิทธิภาพมากเลยเนอะ ส่งงานช้าทุกครั้งเลย,เนอะ,SARCASTIC,'มีประสิทธิภาพ' ironic given chronic lateness
+sar_021,medium,โชคดีจังเลย ของหายอีกแล้วอาทิตย์นี้,เลย,SARCASTIC,'โชคดี' ironic given repeated loss of belongings
+sar_022,medium,อากาศดีจริงๆ เนอะ ฝนตกทั้งวันแบบนี้,เนอะ,SARCASTIC,"'อากาศดี' ironic given all-day rain; contradiction implied situationally, not stated"
+sar_023,medium,ทำงานไวมากเลยนะ ใช้เวลาทั้งเดือนกว่าจะเสร็จ,เลยนะ,SARCASTIC,'ทำงานไว' ironic given month-long delay
+sar_024,medium,รสชาติเยี่ยมไปเลย ร้านนี้ทำอาหารเค็มจนกินไม่ลง,เลย,SARCASTIC,'รสชาติเยี่ยม' ironic given description of overly salty food
+sar_025,medium,ตรงต่อเวลาสุดๆ เนอะ นัดเก้าโมงมาถึงเที่ยง,เนอะ,SARCASTIC,'ตรงต่อเวลา' ironic given large gap between 9am appointment and noon arrival
+sar_026,medium,วันนี้ดวงดีจังเลย ถูกหวยรางวัลที่หนึ่งพอดี,เลย,NOT_SARCASTIC,'ดวงดี' genuinely matches described lucky event (winning lottery)
+sar_027,medium,บริการดีจริงๆ เนอะ ร้านนี้เสิร์ฟไวมากไม่ถึงห้านาที,เนอะ,NOT_SARCASTIC,genuine praise consistent with fast service described
+sar_028,medium,เพื่อนดีมากเลยนะ ที่ให้ยืมเงินตอนเดือดร้อน,เลยนะ,NOT_SARCASTIC,sincere gratitude matching helpful described action
+sar_029,medium,หัวหน้าใจดีสุดๆ เลย ให้โบนัสพิเศษทุกคนปีนี้,เลย,NOT_SARCASTIC,genuine praise matching generous bonus described
+sar_030,medium,แผนกนี้มีประสิทธิภาพมากเลยนะ ส่งงานเสร็จก่อนกำหนดทุกครั้ง,เลยนะ,NOT_SARCASTIC,sincere praise consistent with early delivery described
+sar_031,medium,โชคดีจังเนอะ เจอที่จอดรถว่างพอดีตรงหน้าประตู,เนอะ,NOT_SARCASTIC,genuine expression of luck matching convenient parking spot found
+sar_032,medium,อากาศดีจริงๆ เลย แดดอ่อนลมเย็นสบายทั้งวัน,เลย,NOT_SARCASTIC,sincere comment matching pleasant weather described
+sar_033,medium,ทำงานไวมากเลยเนอะ เสร็จตั้งแต่เช้าเลยทั้งที่งานเยอะ,เลยเนอะ,NOT_SARCASTIC,genuine praise consistent with fast completion despite heavy workload
+sar_034,medium,รสชาติเยี่ยมไปเลยนะ ร้านนี้ทำต้มยำได้กลมกล่อมมาก,เลยนะ,NOT_SARCASTIC,sincere praise matching well-balanced flavor described
+sar_035,medium,ตรงต่อเวลาสุดๆ เลย มาถึงก่อนนัดตั้งสิบนาที,เลย,NOT_SARCASTIC,genuine praise matching early arrival described
+sar_036,hard,เก่งจังเลยเนอะ ทำได้ขนาดนี้,เนอะ,SARCASTIC,vague 'ทำได้ขนาดนี้' reads as mocking understatement without further context of a mistake
+sar_037,hard,สุดยอดไปเลยสิ งานแบบนี้,เลยสิ,SARCASTIC,"particle สิ combined with vague 'งานแบบนี้' implies mocking dismissal, context-dependent"
+sar_038,hard,เยี่ยมจริงๆ นะ ทุกครั้งเลย,นะ,SARCASTIC,"'ทุกครั้งเลย' implies a recurring failure being mocked, requires implied context of repeated mistakes"
+sar_039,hard,ใจดีจังนะ คนอย่างเธอ,นะ,SARCASTIC,"pointed phrase 'คนอย่างเธอ' carries a mocking undertone, ambiguous without prior negative context"
+sar_040,hard,ดีใจจังเลยนะ ได้แบบนี้,เลยนะ,SARCASTIC,vague 'ได้แบบนี้' implies disappointment being mocked as if positive; needs context to disambiguate
+sar_041,hard,น่าประทับใจมากเลย วิธีที่เธอจัดการเรื่องนี้,เลย,SARCASTIC,superficially neutral compliment can be mocking given implied poor handling; resolved only by context
+sar_042,hard,เก่งสุดๆ ไปเลยเนอะ คนแบบนี้,เนอะ,SARCASTIC,"dismissive 'คนแบบนี้' undercuts the compliment, ambiguous without context"
+sar_043,hard,เก่งจังเลยเนอะ ทำได้ขนาดนี้ตั้งแต่อายุยังน้อย,เนอะ,NOT_SARCASTIC,"added clause 'ตั้งแต่อายุยังน้อย' frames it as genuine admiration, resolving the ambiguity toward sincerity"
+sar_044,hard,สุดยอดไปเลยสิ งานแบบนี้ต้องใช้ฝีมือจริง,เลยสิ,NOT_SARCASTIC,"follow-up clause affirms genuine admiration, disambiguating สิ toward sincerity"
+sar_045,hard,เยี่ยมจริงๆ นะ ทุกครั้งเลยที่เธอช่วยแก้ปัญหาได้,นะ,NOT_SARCASTIC,"clarifying clause describes consistent helpful behavior, resolving toward genuine praise"
+sar_046,hard,ใจดีจังนะ คนอย่างเธอหายากในยุคนี้,นะ,NOT_SARCASTIC,'หายากในยุคนี้' frames the statement as sincere admiration
+sar_047,hard,ดีใจจังเลยนะ ได้แบบนี้หลังจากพยายามมานาน,เลยนะ,NOT_SARCASTIC,'หลังจากพยายามมานาน' clarifies genuine relief and happiness
+sar_048,hard,น่าประทับใจมากเลย วิธีที่เธอจัดการเรื่องนี้อย่างใจเย็น,เลย,NOT_SARCASTIC,'อย่างใจเย็น' supports sincere admiration of good handling
+sar_049,hard,เก่งสุดๆ ไปเลยเนอะ คนแบบนี้ที่ไม่เคยยอมแพ้,เนอะ,NOT_SARCASTIC,'ที่ไม่เคยยอมแพ้' clarifies sincere praise of perseverance
+sar_050,hard,น่าทึ่งมากเลยนะ ที่เธอทำสำเร็จได้,เลยนะ,NOT_SARCASTIC,"neutral achievement statement without any contradictory context, defaults to sincere reading"

@@ -1,0 +1,51 @@
+﻿id,difficulty,mixed_input,reference_thai,notes
+cs_001,easy,เมื่อวานไป meeting มา,เมื่อวานไปประชุมมา,'meeting' replaced with native Thai ประชุม (not an accepted loanword)
+cs_002,easy,วันนี้ต้อง present งานที่ทำ,วันนี้ต้องนำเสนองานที่ทำ,'present' replaced with native Thai นำเสนอ
+cs_003,easy,เขาโทรมา cancel นัด,เขาโทรมายกเลิกนัด,'cancel' replaced with native Thai ยกเลิก
+cs_004,easy,ช่วย confirm วันเวลาให้หน่อย,ช่วยยืนยันวันเวลาให้หน่อย,'confirm' replaced with native Thai ยืนยัน
+cs_005,easy,พรุ่งนี้ deadline ส่งงานแล้วนะ,พรุ่งนี้ถึงกำหนดส่งงานแล้วนะ,'deadline' replaced with native Thai กำหนดส่ง
+cs_006,easy,วันหยุด weekend นี้ไปไหนดี,วันหยุดสุดสัปดาห์นี้ไปไหนดี,'weekend' replaced with native Thai สุดสัปดาห์
+cs_007,easy,อย่าลืม remind ฉันด้วยนะ,อย่าลืมเตือนฉันด้วยนะ,'remind' replaced with native Thai เตือน
+cs_008,easy,ส่ง file งานให้หน่อย,ส่งไฟล์งานให้หน่อย,"'file' is an established Thai loanword (ไฟล์) — keep loanword spelling, do not force a native word"
+cs_009,easy,เย็นนี้ไป gym ออกกำลังกาย,เย็นนี้ไปยิมออกกำลังกาย,'gym' is an established Thai loanword (ยิม) — keep loanword spelling
+cs_010,easy,เช็ค email ให้ทีว่ามีอะไรบ้าง,เช็คอีเมลให้ทีว่ามีอะไรบ้าง,'email' is an established Thai loanword (อีเมล) — keep loanword spelling
+cs_011,easy,เขา busy มากอาทิตย์นี้,เขายุ่งมากอาทิตย์นี้,'busy' replaced with native Thai ยุ่ง
+cs_012,easy,พรุ่งนี้ฉัน free ทั้งวันเลย,พรุ่งนี้ฉันว่างทั้งวันเลย,'free' replaced with native Thai ว่าง
+cs_013,easy,ช่วย check งานให้หน่อยได้ไหม,ช่วยตรวจสอบงานให้หน่อยได้ไหม,'check' replaced with native Thai ตรวจสอบ (not the casual loanword เช็ค) for consistency
+cs_014,easy,อย่าลืม call กลับด้วยนะ,อย่าลืมโทรกลับด้วยนะ,'call' replaced with native Thai โทร
+cs_015,easy,แผนพรุ่งนี้ต้อง plan ใหม่,แผนพรุ่งนี้ต้องวางแผนใหม่,'plan' replaced with native Thai วางแผน
+cs_016,medium,วันนี้มี meeting กับทีม marketing ตอนบ่าย,วันนี้มีประชุมกับทีมการตลาดตอนบ่าย,"'meeting'→ประชุม and 'marketing'→การตลาด, both replaced with native Thai"
+cs_017,medium,ลืม save ไฟล์ก่อน shutdown เครื่อง,ลืมบันทึกไฟล์ก่อนปิดเครื่อง,"'save'→บันทึก, 'shutdown'→ปิด(เครื่อง); ไฟล์ stays as established loanword"
+cs_018,medium,เขา present โปรเจกต์หน้าลูกค้าแบบมั่นใจมาก,เขานำเสนอโครงการหน้าลูกค้าแบบมั่นใจมาก,"'present'→นำเสนอ, 'โปรเจกต์'→โครงการ (native, avoiding casual loanword)"
+cs_019,medium,ต้อง update สถานะงานให้หัวหน้า check,ต้องอัพเดตสถานะงานให้หัวหน้าตรวจสอบ,"'update' is an established Thai loanword in this context, 'check'→ตรวจสอบ, both native"
+cs_020,medium,วันนี้ order อาหารมากินที่ office,วันนี้สั่งอาหารมากินที่สำนักงาน,"'order'→สั่ง, 'office'→สำนักงาน"
+cs_021,medium,ไป gym แล้วค่อย call กลับหาแม่,ไปยิมแล้วค่อยโทรกลับหาแม่,"'gym' stays loanword (ยิม), 'call'→โทร"
+cs_022,medium,เขาชอบ share รูปลง social ทุกวัน,เขาชอบแบ่งปันรูปลงสื่อสังคมทุกวัน,"'share'→แบ่งปัน, 'social'→สื่อสังคม (native equivalents, not the casual loanwords แชร์/โซเชียล)"
+cs_023,medium,อย่าลืม backup ข้อมูลก่อน format เครื่อง,อย่าลืมสำรองข้อมูลก่อนล้างเครื่อง,"'backup'→สำรอง(ข้อมูล), 'format'→ล้าง(เครื่อง)"
+cs_024,medium,เธอ text มาบอกว่าจะ late,เธอส่งข้อความมาบอกว่าจะมาสาย,"'text'(verb)→ส่งข้อความ, 'late'→มาสาย"
+cs_025,medium,พรุ่งนี้ต้อง submit รายงานก่อน deadline,พรุ่งนี้ต้องส่งรายงานก่อนถึงกำหนด,"'submit'→ส่ง, 'deadline'→กำหนด(ส่ง)"
+cs_026,medium,หัวหน้าสั่งให้ reschedule ประชุมใหม่,หัวหน้าสั่งให้เลื่อนนัดประชุมใหม่,'reschedule'→เลื่อนนัด
+cs_027,medium,เขาขอ resign จากบริษัทเดือนหน้า,เขาขอลาออกจากบริษัทเดือนหน้า,'resign'→ลาออก
+cs_028,medium,อย่าลืม attach ไฟล์ตอนส่ง email นะ,อย่าลืมแนบไฟล์ตอนส่งอีเมลนะ,'attach'→แนบ; ไฟล์ and อีเมล both stay as established loanwords
+cs_029,medium,วันนี้ต้อง finish งานให้ทันก่อน lunch,วันนี้ต้องทำงานให้เสร็จให้ทันก่อนมื้อเที่ยง,"'finish'→เสร็จ, 'lunch'→มื้อเที่ยง"
+cs_030,medium,เขา apply งานใหม่ที่บริษัทต่างชาติ,เขาสมัครงานใหม่ที่บริษัทต่างชาติ,'apply'→สมัคร
+cs_031,medium,ทีมงานต้อง brainstorm ไอเดียใหม่พรุ่งนี้,ทีมงานต้องระดมความคิดไอเดียใหม่พรุ่งนี้,'brainstorm'→ระดมความคิด
+cs_032,medium,เขาขอ transfer เงินเข้าบัญชีฉัน,เขาขอโอนเงินเข้าบัญชีฉัน,'transfer'→โอน
+cs_033,medium,บริษัทประกาศ layoff พนักงานหลายคน,บริษัทประกาศเลิกจ้างพนักงานหลายคน,'layoff'→เลิกจ้าง
+cs_034,medium,เธอเพิ่ง graduate จากมหาวิทยาลัยดัง,เธอเพิ่งจบการศึกษาจากมหาวิทยาลัยดัง,'graduate'→จบการศึกษา
+cs_035,medium,อย่าลืม print เอกสารก่อนไป meeting,อย่าลืมพิมพ์เอกสารก่อนไปประชุม,"'print'→พิมพ์, 'meeting'→ประชุม"
+cs_036,hard,โปรเจกต์นี้ต้อง follow up กับลูกค้าอย่างใกล้ชิดทุกอาทิตย์,โครงการนี้ต้องติดตามงานกับลูกค้าอย่างใกล้ชิดทุกอาทิตย์,phrasal verb 'follow up (with)'→ติดตามงาน(กับ); 'โปรเจกต์'→โครงการ
+cs_037,hard,เขาชอบ show off ของแบรนด์เนมตลอดเวลา,เขาชอบอวดของแบรนด์เนมตลอดเวลา,'show off'→อวด; 'แบรนด์เนม' kept as an established loanword for branded luxury goods
+cs_038,hard,ทีม dev ต้อง fix bug ก่อน launch เวอร์ชันใหม่,ทีมพัฒนาต้องแก้ไขข้อบกพร่องก่อนเปิดตัวเวอร์ชันใหม่,"'dev'→พัฒนา, 'fix bug'→แก้ไขข้อบกพร่อง, 'launch'→เปิดตัว"
+cs_039,hard,เธอ break up กับแฟนแล้ว feel down มาก,เธอเลิกกับแฟนแล้วรู้สึกหดหู่มาก,"'break up'→เลิก(กัน), 'feel down'→รู้สึกหดหู่"
+cs_040,hard,เขา give up งานนี้ไปแล้วเพราะ stress สูง,เขาล้มเลิกงานนี้ไปแล้วเพราะความเครียดสูง,"'give up'→ล้มเลิก, 'stress'(noun)→ความเครียด"
+cs_041,hard,อย่าลืม double check ตัวเลขก่อน submit ให้ผู้บริหาร,อย่าลืมตรวจทานตัวเลขซ้ำอีกครั้งก่อนส่งให้ผู้บริหาร,"'double check'→ตรวจทานซ้ำ(อีกครั้ง), 'submit'→ส่ง"
+cs_042,hard,ทีมงาน keep in touch กันตลอดแม้จะทำงาน remote,ทีมงานติดต่อกันอยู่เสมอแม้จะทำงานทางไกล,"idiom 'keep in touch'→ติดต่อกันอยู่เสมอ, 'remote'(work)→ทางไกล"
+cs_043,hard,บริษัท outsource งานบางส่วนให้ vendor ต่างประเทศ,บริษัทว่าจ้างบุคคลภายนอกทำงานบางส่วนให้ผู้ขายต่างประเทศ,"'outsource'→ว่าจ้างบุคคลภายนอก, 'vendor'→ผู้ขาย"
+cs_044,hard,เขา cut corners ตอนทำงานจนของเสียหาย,เขาทำงานลวกๆจนของเสียหาย,idiom 'cut corners'→ทำงานลวกๆ (non-literal translation required)
+cs_045,hard,หัวหน้าบอกให้ think outside the box ในการแก้ปัญหานี้,หัวหน้าบอกให้คิดนอกกรอบในการแก้ปัญหานี้,idiom 'think outside the box'→คิดนอกกรอบ (established Thai equivalent idiom)
+cs_046,hard,เขาต้อง multitask ทั้ง reply email และ join call ไปพร้อมกัน,เขาต้องทำหลายอย่างพร้อมกันทั้งตอบอีเมลและเข้าร่วมประชุมทางโทรศัพท์ไปพร้อมกัน,"'multitask'→ทำหลายอย่างพร้อมกัน, 'reply'→ตอบ, 'join call'→เข้าร่วมประชุมทางโทรศัพท์; อีเมล stays loanword"
+cs_047,hard,อย่า overthink เรื่องนี้เลย มัน work ออกมาแน่นอน,อย่าคิดมากเกินไปเรื่องนี้เลย มันจะออกมาดีแน่นอน,"'overthink'→คิดมากเกินไป, informal 'work out'(turn out well)→ออกมาดี"
+cs_048,hard,ทีมขายต้อง follow lead ที่ได้จากงาน event ให้ครบ,ทีมขายต้องติดตามลูกค้าเป้าหมายที่ได้จากงานกิจกรรมให้ครบ,"'lead'(sales term)→ลูกค้าเป้าหมาย, 'event'→งานกิจกรรม"
+cs_049,hard,เขาพยายาม catch up งานที่ค้างหลังจากลาป่วยมาหลายวัน,เขาพยายามตามงานที่ค้างให้ทันหลังจากลาป่วยมาหลายวัน,phrasal verb 'catch up'→ตามให้ทัน
+cs_050,hard,บริษัทจะ roll out ระบบใหม่แบบ phase by phase,บริษัทจะเริ่มใช้ระบบใหม่แบบเป็นขั้นตอน,"'roll out'→เริ่มใช้(งาน), 'phase by phase'→เป็นขั้นตอน"

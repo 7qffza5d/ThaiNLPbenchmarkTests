@@ -1,0 +1,81 @@
+﻿id,difficulty,thai_input,label,notes
+eot_001,easy,วันนี้อากาศดีมากครับ,FINISHED,complete factual statement ending in polite final particle ครับ
+eot_002,easy,ฉันกินข้าวแล้วค่ะ,FINISHED,complete predicate with completed-action marker แล้ว + ค่ะ
+eot_003,easy,เขาไปทำงานทุกวันนะ,FINISHED,complete habitual statement ending in นะ
+eot_004,easy,พรุ่งนี้เราจะไปเที่ยวกันครับ,FINISHED,complete future-tense statement ending in ครับ
+eot_005,easy,หนังเรื่องนี้สนุกมากค่ะ,FINISHED,complete evaluative statement ending in ค่ะ
+eot_006,easy,ผมชื่อสมชายครับ,FINISHED,"complete self-introduction, canonical finished form"
+eot_007,easy,แมวตัวนี้น่ารักจัง,FINISHED,"complete exclamatory statement, self-contained"
+eot_008,easy,เธอเป็นคนใจดีมากค่ะ,FINISHED,complete descriptive statement ending in ค่ะ
+eot_009,easy,บ้านหลังนี้ราคาแพงนะ,FINISHED,complete statement ending in นะ
+eot_010,easy,รถคันนี้สีแดงสวยดี,FINISHED,"complete descriptive clause, grammatically closed"
+eot_011,easy,อาหารร้านนี้อร่อยมากครับ,FINISHED,complete evaluative statement ending in ครับ
+eot_012,easy,เด็กคนนี้ฉลาดจริงๆค่ะ,FINISHED,complete statement ending in ค่ะ
+eot_013,easy,วันเกิดเขาคือวันจันทร์หน้า,FINISHED,"complete copula sentence, full complement given"
+eot_014,easy,ฝนตกหนักเมื่อคืนนี้,FINISHED,"complete past-event statement, no dangling clause"
+eot_015,easy,เขานอนหลับสบายดีครับ,FINISHED,complete statement ending in ครับ
+eot_016,easy,ถ้าคุณมีเวลา,NOT_FINISHED,"conditional clause left hanging, expects a consequence clause"
+eot_017,easy,เพราะฉันอยากไปเที่ยว,NOT_FINISHED,"reason clause with เพราะ, expects a following main clause"
+eot_018,easy,เขาบอกว่าจะไปแต่,NOT_FINISHED,contrastive conjunction แต่ trails without continuation
+eot_019,easy,ถึงแม้ว่าเขาจะเหนื่อย,NOT_FINISHED,"concessive clause with ถึงแม้ว่า, expects a main clause"
+eot_020,easy,หลังจากที่กินข้าวเสร็จ,NOT_FINISHED,"time clause with หลังจากที่, expects continuation"
+eot_021,easy,ก่อนที่จะออกจากบ้าน,NOT_FINISHED,"time clause with ก่อนที่จะ, incomplete without main clause"
+eot_022,easy,ในขณะที่เธอกำลังทำงาน,NOT_FINISHED,simultaneous time clause left dangling
+eot_023,easy,ตั้งแต่ตอนที่เขามาถึง,NOT_FINISHED,"time clause with ตั้งแต่, expects continuation"
+eot_024,easy,เมื่อวานนี้ที่ฉันไปตลาด,NOT_FINISHED,relative time clause without resolving predicate
+eot_025,easy,ผมคิดว่าคง,NOT_FINISHED,modal adverb คง left without the predicate it modifies
+eot_026,easy,ทั้งที่รู้ว่าไม่ดี,NOT_FINISHED,concessive clause ทั้งที่ needs a following clause
+eot_027,easy,เนื่องจากสภาพอากาศไม่ดี,NOT_FINISHED,"reason clause with เนื่องจาก, expects consequence"
+eot_028,easy,ถึงเวลาที่เราจะต้อง,NOT_FINISHED,modal auxiliary จะต้อง left without a verb
+eot_029,easy,ด้วยเหตุผลที่ว่า,NOT_FINISHED,reason-introducing phrase with no complement clause
+eot_030,easy,ระหว่างที่รอรถเมล์อยู่,NOT_FINISHED,"time clause with ระหว่างที่, needs a main clause"
+eot_031,medium,งานที่เขาทำอยู่นั้นเสร็จเรียบร้อยแล้ว,FINISHED,relative clause resolved by complete predicate เสร็จเรียบร้อยแล้ว
+eot_032,medium,ปัญหาที่เกิดขึ้นได้รับการแก้ไขแล้วค่ะ,FINISHED,"passive construction fully resolved, ends in ค่ะ"
+eot_033,medium,เรื่องที่คุยกันเมื่อเช้าจบลงด้วยดี,FINISHED,topic clause resolved with complete result phrase
+eot_034,medium,สิ่งที่เขาพูดมาทั้งหมดเป็นความจริง,FINISHED,nominalized clause closed by complete copula predicate
+eot_035,medium,โครงการนี้ผ่านการอนุมัติเรียบร้อยแล้ว,FINISHED,complete passive statement with resultative แล้ว
+eot_036,medium,คำถามที่ถามมานั้นตอบไปหมดแล้วครับ,FINISHED,"relative clause resolved, ends in ครับ"
+eot_037,medium,ข่าวที่ลงในหนังสือพิมพ์เป็นเรื่องจริง,FINISHED,relative clause closed by complete predicate
+eot_038,medium,แผนงานที่วางไว้ดำเนินไปตามกำหนด,FINISHED,relative clause resolved with complete result
+eot_039,medium,ของที่สั่งมาส่งถึงบ้านแล้วค่ะ,FINISHED,"relative clause resolved, ends in ค่ะ"
+eot_040,medium,เอกสารที่ต้องใช้เตรียมไว้พร้อมแล้ว,FINISHED,relative clause resolved with พร้อมแล้ว
+eot_041,medium,บทเรียนที่สอนวันนี้จบตรงนี้แหละ,FINISHED,complete statement with emphatic final particle แหละ
+eot_042,medium,เงินที่ยืมไปคืนให้หมดแล้วนะ,FINISHED,"relative clause resolved, ends in นะ"
+eot_043,medium,ความเข้าใจผิดที่มีคลี่คลายไปแล้ว,FINISHED,relative clause resolved with คลี่คลายไปแล้ว
+eot_044,medium,รายงานฉบับนี้เขียนเสร็จตั้งแต่เมื่อคืน,FINISHED,"complete statement with time adjunct, no dangling element"
+eot_045,medium,นัดหมายที่ทำไว้ถูกยกเลิกไปแล้วครับ,FINISHED,"passive relative clause resolved, ends in ครับ"
+eot_046,medium,ไม่ว่าจะเกิดอะไรขึ้นก็ตาม เรา,NOT_FINISHED,concessive clause resolved but main clause subject เรา left without predicate
+eot_047,medium,สิ่งที่อยากบอกคือ,NOT_FINISHED,topic-comment structure ending in copula คือ awaiting complement
+eot_048,medium,เหตุผลที่เขาไม่มาวันนี้เพราะ,NOT_FINISHED,reason clause ending in เพราะ awaiting the actual reason
+eot_049,medium,อย่างแรกที่ต้องทำคือ,NOT_FINISHED,enumerator ending in คือ awaiting the listed item
+eot_050,medium,ปัญหาหลักที่เจอตอนนี้คือ,NOT_FINISHED,topic clause ending in คือ awaiting complement
+eot_051,medium,ข้อดีของวิธีนี้ก็คือ,NOT_FINISHED,topic clause ending in ก็คือ awaiting complement
+eot_052,medium,สาเหตุที่ทำให้ล่าช้าคือ,NOT_FINISHED,topic clause ending in คือ awaiting complement
+eot_053,medium,สิ่งสำคัญที่สุดตอนนี้คือ,NOT_FINISHED,topic clause ending in คือ awaiting complement
+eot_054,medium,คำแนะนำที่อยากให้คือ,NOT_FINISHED,topic clause ending in คือ awaiting complement
+eot_055,medium,เป้าหมายของโครงการนี้คือ,NOT_FINISHED,topic clause ending in คือ awaiting complement
+eot_056,medium,ข้อสังเกตที่น่าสนใจคือ,NOT_FINISHED,topic clause ending in คือ awaiting complement
+eot_057,medium,ทางออกของปัญหานี้น่าจะเป็น,NOT_FINISHED,modal predicate น่าจะเป็น left without complement
+eot_058,medium,ความแตกต่างระหว่างสองอย่างนี้คือ,NOT_FINISHED,topic clause ending in คือ awaiting complement
+eot_059,medium,แนวทางที่ควรทำต่อไปคือ,NOT_FINISHED,topic clause ending in คือ awaiting complement
+eot_060,medium,จุดที่ต้องระวังเป็นพิเศษคือ,NOT_FINISHED,topic clause ending in คือ awaiting complement
+eot_061,hard,จะไปหรือไม่ไปก็ได้ แล้วแต่คุณ,FINISHED,"permissive ก็ได้...แล้วแต่ construction is a complete, self-resolving utterance despite containing ก็"
+eot_062,hard,เขาจะเข้าใจหรือไม่เข้าใจก็ช่างเถอะ,FINISHED,"complete dismissive construction ก็ช่างเถอะ, closed despite ก็"
+eot_063,hard,อยากกินก็กิน ไม่อยากก็ไม่ต้องฝืน,FINISHED,"complete parallel permissive construction, fully resolved"
+eot_064,hard,มันจะเกิดขึ้นก็ให้มันเกิด,FINISHED,complete resigned-permission construction ก็ให้...เกิด
+eot_065,hard,ใครจะว่ายังไงก็ปล่อยเขาไป,FINISHED,"complete dismissive imperative, closed despite ก็"
+eot_066,hard,จะได้หรือไม่ได้ก็ลองดูก่อน,FINISHED,complete suggestion closed by ลองดูก่อน
+eot_067,hard,อยากไปก็ไป ไม่มีใครห้าม,FINISHED,"complete permissive statement, fully resolved"
+eot_068,hard,ถ้าไม่ไหวก็พักได้นะ,FINISHED,conditional resolved by complete permissive clause พักได้นะ
+eot_069,hard,เรื่องนี้จะจบยังไงก็แล้วแต่เวลา,FINISHED,complete statement resolved by แล้วแต่เวลา
+eot_070,hard,จะเชื่อหรือไม่เชื่อก็แล้วแต่คุณ,FINISHED,complete statement resolved by แล้วแต่คุณ
+eot_071,hard,เรื่องที่จะเล่าให้ฟังวันนี้มันเกี่ยวกับ,NOT_FINISHED,looks complete syntactically up to the verb but trails after เกี่ยวกับ awaiting an object
+eot_072,hard,ของที่ซื้อมามีทั้งเสื้อผ้ากับ,NOT_FINISHED,enumeration left hanging after conjunction กับ awaiting the next list item
+eot_073,hard,คนที่มาในงานวันนั้นมีทั้งญาติและ,NOT_FINISHED,enumeration left hanging after conjunction และ
+eot_074,hard,เขาซื้อมาสามชิ้นคือปากกา สมุด กับ,NOT_FINISHED,numbered list promises three items but trails after the second กับ
+eot_075,hard,แผนที่วางไว้มีสองข้อคือหนึ่ง,NOT_FINISHED,enumerator promises two points but trails right after หนึ่ง
+eot_076,hard,อาหารที่สั่งมามีทั้งต้มยำและ,NOT_FINISHED,enumeration left hanging after conjunction และ
+eot_077,hard,ทางเลือกตอนนี้มีอยู่สองทางคือ,NOT_FINISHED,enumerator คือ promises two options but trails before naming them
+eot_078,hard,งานที่ต้องทำวันนี้แบ่งเป็นสามอย่างได้แก่,NOT_FINISHED,enumerator ได้แก่ promises three items but trails before listing
+eot_079,hard,ผลไม้ที่ชอบมีทั้งมะม่วงกับ,NOT_FINISHED,enumeration left hanging after conjunction กับ
+eot_080,hard,ห้องที่จองไว้มีสองแบบคือ,NOT_FINISHED,enumerator คือ promises two types but trails before naming them
