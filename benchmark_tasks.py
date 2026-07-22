@@ -31,7 +31,7 @@ Usage:
     python benchmark_tasks.py --task isan          --test_set task5_isan_test.csv              --output results_tts.csv
 
     # Run only a subset of models:
-    python benchmark_tasks.py --task sarcasm --test_set sarcasm_test_set.csv --models claude typhoon
+    python benchmark_tasks.py --task sarcasm --test_set sarcasm_test_set.csv --models claude typhoon --delay 5 (any amount of delay in seconds)
 """
 
 import os
@@ -40,7 +40,7 @@ import time
 import argparse
 from typing import Callable, Dict, List, Optional
 
-import editdistance
+import Levenshtein
 
 try:
     from dotenv import load_dotenv
@@ -171,7 +171,7 @@ def cer(prediction: str, reference: str) -> float:
     """Character Error Rate via Levenshtein edit distance."""
     if len(reference) == 0:
         return 0.0 if len(prediction) == 0 else 1.0
-    return editdistance.eval(prediction, reference) / len(reference)
+    return Levenshtein.distance(prediction, reference) / len(reference)
 
 
 def extract_label(text: str, valid_labels: List[str]) -> str:
