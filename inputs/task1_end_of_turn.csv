@@ -79,3 +79,324 @@ eot_077,hard,ทางเลือกตอนนี้มีอยู่สอ�
 eot_078,hard,งานที่ต้องทำวันนี้แบ่งเป็นสามอย่างได้แก่,NOT_FINISHED,enumerator ได้แก่ promises three items but trails before listing
 eot_079,hard,ผลไม้ที่ชอบมีทั้งมะม่วงกับ,NOT_FINISHED,enumeration left hanging after conjunction กับ
 eot_080,hard,ห้องที่จองไว้มีสองแบบคือ,NOT_FINISHED,enumerator คือ promises two types but trails before naming them
+id,difficulty,thai_input,label,notes
+eot_081,easy,โพสต์นี้มีคนไลก์เยอะมากเลย,FINISHED,"complete evaluative statement about a social media post, ends in เลย"
+eot_082,easy,กินยาแล้วหรือยัง,FINISHED,complete question closed by หรือยัง; a finished turn can be interrogative
+eot_083,easy,เพื่อที่จะเก็บเงินซื้อบ้าน,NOT_FINISHED,"purpose clause with เพื่อที่จะ, expects a following main clause"
+eot_084,easy,แม้จะอ่านหนังสือมาทั้งคืน,NOT_FINISHED,"concessive clause with แม้จะ, expects a contrasting main clause"
+eot_085,medium,รถไฟฟ้าที่ต้องต่อสายมาถึงตรงเวลาพอดี,FINISHED,relative clause resolved by complete time-adjunct predicate; transport context
+eot_086,medium,ผลตรวจสุขภาพที่รอมาสองอาทิตย์ออกมาปกติดี,FINISHED,"relative clause resolved by complete result predicate, no แล้ว needed; health context"
+eot_087,medium,ทีมฟุตบอลโรงเรียนในนัดชิงชนะเลิศอาจจะ,NOT_FINISHED,modal อาจจะ left without the verb it should modify; school sports context
+eot_088,medium,ข้อเสนอที่เขายื่นไปเมื่อสัปดาห์ก่อนถูก,NOT_FINISHED,passive marker ถูก left without its verb; interrupted passive construction
+eot_089,hard,ของที่ต้องใช้ทำต้มยำก็มีตะไคร้ ใบมะกรูด พริก เป็นต้น,FINISHED,"enumeration closed by เป็นต้น (""etc.""); list is not left open"
+eot_090,hard,จะโกรธกันจริงจังไปทำไม ในเมื่อพรุ่งนี้ก็คงลืมกันไปแล้ว,FINISHED,rhetorical question fully resolved by its own supporting reason clause
+eot_091,hard,ยิ่งทำงานหนักมากเท่าไหร่ ผลตอบแทนที่ได้กลับ,NOT_FINISHED,correlative ยิ่ง...เท่าไหร่ left without its expected ก็ยิ่ง resolution
+eot_092,hard,มีข่าวลือว่าบริษัทจะยุบแผนกนี้ทิ้งเพราะเหตุผลด้านการเงินที่,NOT_FINISHED,triple-nested clause (quotative + reason + relative) trailing after ที่
+eot_093,easy,แม่ทำกับข้าวเสร็จแล้วค่ะ,FINISHED,"complete resultative statement, ends in แล้วค่ะ; family/cooking context"
+eot_094,easy,วันนี้ประชุมเลื่อนไปเป็นบ่ายสามครับ,FINISHED,complete statement ending in ครับ; work-schedule context
+eot_095,easy,การบ้านวิชาเลขทำเสร็จหมดแล้ว,FINISHED,"complete resultative statement, bare (no final particle); school context"
+eot_096,easy,รถเมล์สาย 8 มาถึงป้ายแล้ว,FINISHED,"complete resultative statement, bare; transport context"
+eot_097,easy,หมอนัดตรวจอีกทีเดือนหน้า,FINISHED,"complete statement, bare; health/appointment context"
+eot_098,easy,คลิปนี้มีคนแชร์เป็นหมื่นเลย,FINISHED,"complete evaluative statement, ends in เลย; social media context"
+eot_099,easy,เดือนนี้ค่าไฟแพงขึ้นเยอะจัง,FINISHED,"complete exclamatory statement, ends in จัง; finance context"
+eot_100,easy,มือถือรุ่นใหม่ออกมาแล้วนะ,FINISHED,complete statement ending in นะ; technology context
+eot_101,easy,เสื้อตัวนี้ลดราคาห้าสิบเปอร์เซ็นต์,FINISHED,"complete statement, bare; shopping context"
+eot_102,easy,ทีมโปรดของผมชนะเมื่อคืนครับ,FINISHED,complete statement ending in ครับ; sports context
+eot_103,easy,พรุ่งนี้อากาศจะหนาวลงอีกนะครับ,FINISHED,complete statement ending in นะครับ; weather context
+eot_104,easy,หนังเรื่องใหม่จะเข้าฉายสัปดาห์หน้า,FINISHED,"complete future-tense statement, bare; entertainment context"
+eot_105,easy,ตั๋วเครื่องบินไปเชียงใหม่จองไว้แล้วค่ะ,FINISHED,"complete resultative statement, ends in ค่ะ; travel context"
+eot_106,easy,ห้องครัวทาสีใหม่เสร็จแล้ว,FINISHED,"complete resultative statement, bare; home context"
+eot_107,easy,ปีนี้ฝนตกน้อยกว่าปีที่แล้วมาก,FINISHED,"complete comparative statement, bare; environment context"
+eot_108,easy,เพื่อนบ้านย้ายเข้ามาอยู่ใหม่เมื่ออาทิตย์ก่อน,FINISHED,"complete statement with time adjunct, bare; community context"
+eot_109,easy,บัตรประชาชนใบใหม่มารับได้แล้วครับ,FINISHED,complete statement ending in ครับ; government/bureaucracy context
+eot_110,easy,เขาสองคนคบกันมาสามปีแล้ว,FINISHED,"complete statement, bare; relationship context"
+eot_111,easy,แมวที่บ้านคลอดลูกเมื่อวานนี้,FINISHED,"complete statement with time adjunct, bare; pets context"
+eot_112,easy,เขาเริ่มเรียนกีตาร์ได้สองเดือนแล้วค่ะ,FINISHED,complete statement ending in ค่ะ; hobby context
+eot_113,easy,ปีนี้ครอบครัวจะไปเที่ยวสงกรานต์ที่ภูเก็ต,FINISHED,"complete future-tense statement, bare; festival/family context"
+eot_114,easy,ข่าวช่องนี้รายงานเรื่องนี้ตั้งแต่เช้า,FINISHED,"complete statement, bare; news context"
+eot_115,easy,ลูกสาวสอบเข้ามหาวิทยาลัยติดแล้วค่ะ,FINISHED,"complete resultative statement, ends in ค่ะ; family/school context"
+eot_116,easy,ร้านนี้ก๋วยเตี๋ยวอร่อยที่สุดในซอยเลย,FINISHED,"complete evaluative statement, ends in เลย; food context"
+eot_117,easy,เขาลาออกจากงานเดือนที่แล้วครับ,FINISHED,complete statement ending in ครับ; work context
+eot_118,easy,ครูให้การบ้านเยอะมากอาทิตย์นี้,FINISHED,"complete statement, bare; school context"
+eot_119,easy,ทางด่วนช่วงนี้รถติดมากตอนเช้า,FINISHED,"complete statement, bare; transport context"
+eot_120,easy,นอนดึกบ่อยๆแบบนี้ไม่ดีต่อสุขภาพนะ,FINISHED,"complete cautionary statement, ends in นะ; health context"
+eot_121,easy,เพจนี้อัพเดตข่าวเร็วมากเลยค่ะ,FINISHED,"complete evaluative statement, ends in เลยค่ะ; social media context"
+eot_122,easy,เขาผ่อนรถหมดแล้วเมื่อเดือนก่อน,FINISHED,"complete resultative statement, bare; finance context"
+eot_123,easy,แอพนี้ใช้งานง่ายกว่าที่คิดไว้เยอะ,FINISHED,"complete comparative statement, bare; technology context"
+eot_124,easy,ของออนไลน์ที่สั่งมาถึงเร็วกว่ากำหนดนะ,FINISHED,"relative clause resolved by comparative predicate, ends in นะ; shopping context"
+eot_125,easy,เขาวิ่งมาราธอนครั้งแรกสำเร็จแล้วครับ,FINISHED,"complete resultative statement, ends in ครับ; sports context"
+eot_126,easy,เมื่อคืนฟ้าผ่าดังมากจนตกใจเลย,FINISHED,"complete result-clause statement (จน...เลย), ends in เลย; weather context"
+eot_127,easy,คอนเสิร์ตรอบนี้บัตรขายหมดภายในสิบนาที,FINISHED,"complete statement, bare; entertainment context"
+eot_128,easy,พาสปอร์ตของเขาหมดอายุไปแล้วสามเดือน,FINISHED,"complete resultative statement, bare; travel context"
+eot_129,easy,บ้านหลังนี้ปลูกมากว่ายี่สิบปีแล้ว,FINISHED,"complete statement with duration, bare; home context"
+eot_130,easy,เมืองนี้เริ่มรณรงค์ลดใช้ถุงพลาสติกแล้วครับ,FINISHED,"complete resultative statement, ends in ครับ; environment context"
+eot_131,easy,ชุมชนนี้จัดตลาดนัดทุกเย็นวันศุกร์,FINISHED,"complete habitual statement, bare; community context"
+eot_132,easy,การขอวีซ่ารอบนี้ใช้เวลาสั้นกว่าที่คิด,FINISHED,"complete comparative statement, bare; government context"
+eot_133,easy,พวกเขาเลิกทะเลาะกันแล้วนะตอนนี้,FINISHED,"complete resultative statement, ends in นะ; relationship context"
+eot_134,easy,หมาที่บ้านกลัวเสียงฟ้าร้องมากค่ะ,FINISHED,"relative-subject statement resolved by complete predicate, ends in ค่ะ; pets context"
+eot_135,easy,เขาปลูกต้นไม้ในบ้านได้สวยมากเลย,FINISHED,"complete evaluative statement, ends in เลย; hobby context"
+eot_136,easy,ปีใหม่นี้จะไปนับถอยหลังที่เซ็นทรัลเวิลด์,FINISHED,"complete future-tense statement, bare, subject dropped; festival context"
+eot_137,easy,เรื่องนี้เป็นข่าวใหญ่ไปทั่วโซเชียลเลย,FINISHED,"complete statement, ends in เลย; news context"
+eot_138,easy,พี่ชายจะแต่งงานปลายปีนี้ครับ,FINISHED,"complete future-tense statement, ends in ครับ; family context"
+eot_139,easy,กาแฟร้านนี้เข้มไปนิดสำหรับผมนะ,FINISHED,"complete opinion statement, ends in นะ; food context"
+eot_140,easy,หัวหน้าอนุมัติโปรเจกต์นี้แล้วค่ะ,FINISHED,"complete resultative statement, ends in ค่ะ; work context"
+eot_141,easy,มหาวิทยาลัยประกาศผลสอบวันนี้,FINISHED,"complete statement, bare; school context"
+eot_142,easy,แท็กซี่คันนี้ไม่ยอมเปิดมิเตอร์เลย,FINISHED,"complete negative statement, ends in เลย; transport context"
+eot_143,easy,เขาไปฉีดวัคซีนไข้หวัดใหญ่มาแล้ว,FINISHED,"complete resultative statement, bare; health context"
+eot_144,easy,สตอรี่ที่โพสต์เมื่อเช้าหายไปแล้ว,FINISHED,"relative clause resolved by complete predicate, bare; social media context"
+eot_145,easy,ธนาคารปรับดอกเบี้ยขึ้นอีกรอบแล้วครับ,FINISHED,"complete resultative statement, ends in ครับ; finance context"
+eot_146,easy,คอมพิวเตอร์เครื่องนี้เสียอีกแล้วนะ,FINISHED,"complete statement, ends in นะ; technology context"
+eot_147,easy,ร้านนี้ปิดกิจการไปตั้งแต่ปีที่แล้ว,FINISHED,"complete statement with time adjunct, bare; shopping context"
+eot_148,easy,การแข่งขันวันนี้ถูกเลื่อนเพราะฝนตก,FINISHED,"complete passive statement with resolved reason, bare; sports context"
+eot_149,easy,หมอกลงหนักมากตอนเช้านี้เลยค่ะ,FINISHED,"complete statement, ends in เลยค่ะ; weather context"
+eot_150,easy,เพลงนี้ติดชาร์ตอันดับหนึ่งสามสัปดาห์แล้ว,FINISHED,"complete statement with duration, bare; entertainment context"
+eot_151,easy,หากพ่อแม่อนุญาต,NOT_FINISHED,"conditional clause with หาก (formal variant of ถ้า), expects a consequence clause; family context"
+eot_152,easy,เนื่องด้วยงานเยอะมากช่วงนี้,NOT_FINISHED,"reason clause with เนื่องด้วย, expects a consequence; work context"
+eot_153,easy,สมมติว่าสอบตก,NOT_FINISHED,"hypothetical clause with สมมติว่า, expects a consequence clause; school context"
+eot_154,easy,พอรถไฟฟ้ามาถึง,NOT_FINISHED,"temporal clause with พอ (""as soon as""), expects a ก็ resolution; transport context"
+eot_155,easy,จนกว่าแผลจะหายดี,NOT_FINISHED,"clause with จนกว่า (""until""), expects a main clause; health context"
+eot_156,easy,เว้นแต่มีคนมาคอมเมนต์ก่อน,NOT_FINISHED,"exception clause with เว้นแต่, expects a main clause; social media context"
+eot_157,easy,ยกเว้นว่าจะได้โบนัสพิเศษ,NOT_FINISHED,"exception clause with ยกเว้นว่า, expects a main clause; finance context"
+eot_158,easy,โดยที่ไม่มีใครสังเกตเห็น,NOT_FINISHED,"manner clause with โดยที่, expects an anchoring main clause; technology context"
+eot_159,easy,ตราบใดที่ยังมีของเหลืออยู่,NOT_FINISHED,"clause with ตราบใดที่ (""as long as""), expects a consequence; shopping context"
+eot_160,easy,ทันทีที่นกหวีดดัง,NOT_FINISHED,"temporal clause with ทันทีที่, expects a following main clause; sports context"
+eot_161,easy,แทนที่จะออกไปเที่ยวข้างนอก,NOT_FINISHED,"clause with แทนที่จะ (""instead of""), expects a contrasting main clause; weather context"
+eot_162,easy,ต่อให้คิวยาวแค่ไหน,NOT_FINISHED,"concessive clause with ต่อให้, expects a resolving main clause; entertainment context"
+eot_163,easy,เมื่อเครื่องลงจอดที่สนามบิน,NOT_FINISHED,"temporal clause with เมื่อ, expects a following main clause; travel context"
+eot_164,easy,มัวแต่ดูมือถือทั้งวัน,NOT_FINISHED,"clause with มัวแต่ (""too busy doing X""), expects a consequence; home context"
+eot_165,easy,นอกจากจะประหยัดพลังงานแล้วยัง,NOT_FINISHED,"correlative clause นอกจากจะ...แล้วยัง left mid-way, expects the second item; environment context"
+eot_166,easy,ไม่ว่าใครจะพูดยังไงก็,NOT_FINISHED,free-choice clause ไม่ว่า...ก็ left before its resolving predicate; community context
+eot_167,easy,กว่าเอกสารจะออกมาครบ,NOT_FINISHED,"clause with กว่าจะ (""by the time""), expects a main clause; government context"
+eot_168,easy,จนถึงขั้นที่ไม่คุยกันเลย,NOT_FINISHED,result clause จนถึงขั้นที่ trailing without its cause; relationship context
+eot_169,easy,อันเนื่องมาจากพฤติกรรมก้าวร้าวของมัน,NOT_FINISHED,"formal reason clause อันเนื่องมาจาก, expects a consequence; pets context"
+eot_170,easy,เพียงแต่อยากลองทำดูสักครั้ง,NOT_FINISHED,"clause with เพียงแต่ (""just/merely""), expects a contrasting continuation; hobby context"
+eot_171,easy,นับแต่เริ่มจัดงานเทศกาลนี้มา,NOT_FINISHED,"temporal clause with นับแต่, expects a main clause; festival context"
+eot_172,easy,พร้อมกับที่ข่าวนี้แพร่กระจายไป,NOT_FINISHED,"temporal clause พร้อมกับที่, expects a following main clause; news context"
+eot_173,easy,หลังที่ทุกคนกินข้าวเสร็จ,NOT_FINISHED,"temporal clause with หลังที่ (short variant of หลังจากที่), expects a main clause; family context"
+eot_174,easy,ขนาดพยายามลดน้ำหนักมาเป็นเดือน,NOT_FINISHED,"concessive-emphatic clause with ขนาด, expects a contrasting main clause; health context"
+eot_175,easy,ในฐานะที่เป็นหัวหน้าโปรเจกต์นี้,NOT_FINISHED,"clause with ในฐานะที่ (""in the capacity of""), expects a main clause; work context"
+eot_176,easy,เผื่อว่าผลสอบจะออกมาไม่ดี,NOT_FINISHED,"precautionary clause with เผื่อว่า, expects a main clause; school context"
+eot_177,easy,จนกระทั่งรถไฟขบวนสุดท้ายออกจากชานชาลา,NOT_FINISHED,"clause with จนกระทั่ง (""until""), expects a main clause; transport context"
+eot_178,easy,ยามที่ฝนตกหนักแบบนี้,NOT_FINISHED,"temporal clause with ยามที่ (semi-formal), expects a main clause; weather context"
+eot_179,easy,ในกรณีที่บัตรคอนเสิร์ตขายหมดเร็วกว่ากำหนด,NOT_FINISHED,"conditional clause with ในกรณีที่, expects a main clause; entertainment context"
+eot_180,easy,แม้กระทั่งตอนที่เครื่องกำลังจะออก,NOT_FINISHED,"concessive clause with แม้กระทั่ง, expects a contrasting main clause; travel context"
+eot_181,easy,เมื่อไหร่ก็ตามที่ต้องย้ายบ้าน,NOT_FINISHED,"free-choice temporal clause เมื่อไหร่ก็ตามที่, expects a main clause; home context"
+eot_182,easy,ด้วยเหตุที่มลพิษทางอากาศเพิ่มขึ้นทุกปี,NOT_FINISHED,"formal reason clause ด้วยเหตุที่, expects a consequence; environment context"
+eot_183,easy,ก็ต่อเมื่อทุกคนในหมู่บ้านเห็นด้วย,NOT_FINISHED,"clause with ก็ต่อเมื่อ (""only when""), expects a main clause; community context"
+eot_184,easy,ในเมื่อระบบออนไลน์ของหน่วยงานล่มบ่อยขนาดนี้,NOT_FINISHED,"premise clause with ในเมื่อ, expects a consequence; government context"
+eot_185,easy,นอกเสียจากว่าเขาจะขอโทษก่อน,NOT_FINISHED,"exception clause with นอกเสียจากว่า, expects a main clause; relationship context"
+eot_186,easy,นับจากวันที่เริ่มเลี้ยงมันมา,NOT_FINISHED,"temporal clause with นับจากวันที่, expects a main clause; pets context"
+eot_187,easy,ราวกับว่าไม่เคยจับกล้องมาก่อนเลย,NOT_FINISHED,"comparative clause ราวกับว่า, needs an anchoring main clause; hobby context"
+eot_188,easy,เพราะเทศกาลปีนี้จัดใหญ่กว่าทุกปี,NOT_FINISHED,"reason clause with เพราะ, expects a consequence clause; festival context"
+eot_189,easy,แค่ข่าวนี้เผยแพร่ออกไปไม่ถึงชั่วโมง,NOT_FINISHED,"clause with แค่...ก็ (rapid-consequence), expects the ก็ clause; news context"
+eot_190,easy,เพียงเพราะน้องคนเล็กอยากได้ของเล่นชิ้นนั้น,NOT_FINISHED,"emphatic reason clause เพียงเพราะ, expects a consequence; family context"
+eot_191,easy,ระหว่างที่ครูกำลังตรวจข้อสอบอยู่,NOT_FINISHED,"temporal clause with ระหว่างที่, expects a main clause; school context"
+eot_192,easy,เพราะลูกค้ารายใหญ่ยกเลิกออเดอร์กะทันหัน,NOT_FINISHED,"reason clause with เพราะ, expects a consequence clause; work context"
+eot_193,easy,ถ้าไม่รีบออกจากบ้านตอนนี้,NOT_FINISHED,"conditional clause with ถ้า, expects a consequence clause; transport context"
+eot_194,easy,หากอาการไม่ดีขึ้นภายในสามวัน,NOT_FINISHED,"conditional clause with หาก, expects a consequence clause; health context"
+eot_195,easy,เผื่อมีคนมาแท็กชื่อในโพสต์,NOT_FINISHED,"precautionary clause with เผื่อ, expects a main clause; social media context"
+eot_196,easy,พอเงินเดือนออกทุกสิ้นเดือน,NOT_FINISHED,"temporal clause with พอ, expects a ก็ resolution; finance context"
+eot_197,easy,เนื่องจากอินเทอร์เน็ตช้ามากช่วงนี้,NOT_FINISHED,"reason clause with เนื่องจาก, expects a consequence; technology context"
+eot_198,easy,แม้ราคาจะแพงกว่าร้านอื่นนิดหน่อย,NOT_FINISHED,"concessive clause with แม้, expects a contrasting main clause; shopping context"
+eot_199,easy,ก่อนที่การแข่งขันจะเริ่มอีกสิบนาที,NOT_FINISHED,"temporal clause with ก่อนที่, expects a main clause; sports context"
+eot_200,easy,จนกว่าพายุลูกนี้จะผ่านพ้นไป,NOT_FINISHED,"clause with จนกว่า, expects a main clause; weather context"
+eot_201,easy,เพราะตั๋วรอบดึกราคาถูกกว่า,NOT_FINISHED,"reason clause with เพราะ, expects a consequence clause; entertainment context"
+eot_202,easy,ตราบใดที่ยังมีวันลาเหลืออยู่,NOT_FINISHED,"clause with ตราบใดที่, expects a main clause; travel context"
+eot_203,easy,หลังจากที่ย้ายเข้ามาอยู่ได้ไม่ถึงเดือน,NOT_FINISHED,"temporal clause with หลังจากที่, expects a main clause; home context"
+eot_204,easy,เพื่อที่จะลดปริมาณขยะในครัวเรือน,NOT_FINISHED,"purpose clause with เพื่อที่จะ, expects a main clause; environment context"
+eot_205,easy,ทันทีที่ประกาศเสียงตามสายในหมู่บ้านดังขึ้น,NOT_FINISHED,"temporal clause with ทันทีที่, expects a main clause; community context"
+eot_206,easy,ตั้งแต่วันที่ทั้งคู่เจอกันครั้งแรก,NOT_FINISHED,"temporal clause with ตั้งแต่วันที่, expects a main clause; relationship context"
+eot_207,easy,ถึงแม้จะฝึกมาหลายเดือนแล้ว,NOT_FINISHED,"concessive clause with ถึงแม้จะ, expects a contrasting main clause; pets context"
+eot_208,easy,เมื่อสำนักข่าวหลายแห่งเริ่มนำเสนอเรื่องเดียวกัน,NOT_FINISHED,"temporal clause with เมื่อ, expects a main clause; news context"
+eot_209,medium,รายงานที่ต้องส่งวันนี้เขียนเสร็จเรียบร้อยแล้วครับ,FINISHED,"relative clause resolved by complete predicate, ends in ครับ; work context"
+eot_210,medium,เค้กที่อบไว้สำหรับงานวันเกิดออกมาสวยมาก,FINISHED,relative clause resolved by complete evaluative predicate; family/food context
+eot_211,medium,โจทย์เลขที่ครูให้ทำเมื่อเช้าแก้ได้หมดแล้ว,FINISHED,relative clause resolved by complete resultative predicate; school context
+eot_212,medium,ตั๋วรถทัวร์ที่จองไว้ล่วงหน้าได้ที่นั่งริมหน้าต่างพอดี,FINISHED,relative clause resolved by complete predicate; transport context
+eot_213,medium,ยาที่หมอสั่งให้กินติดต่อกันเจ็ดวันหมดขวดแล้ว,FINISHED,relative clause resolved by complete resultative predicate; health context
+eot_214,medium,คอมเมนต์ที่มีคนด่ากันในโพสต์ถูกลบไปหมดแล้ว,FINISHED,relative clause resolved by complete passive predicate; social media context
+eot_215,medium,หนี้บัตรเครดิตที่ค้างมานานผ่อนหมดในที่สุด,FINISHED,relative clause resolved by complete predicate with ในที่สุด; finance context
+eot_216,medium,โปรแกรมที่แครชบ่อยๆอัพเดตแก้ไขเรียบร้อยแล้ว,FINISHED,relative clause resolved by complete predicate; technology context
+eot_217,medium,รองเท้าคู่ที่มองหามานานเจอในร้านนี้พอดี,FINISHED,relative clause resolved by complete predicate; shopping context
+eot_218,medium,นักวิ่งที่บาดเจ็บตั้งแต่ต้นฤดูกลับมาซ้อมได้แล้ว,FINISHED,relative-subject clause resolved by complete predicate; sports context
+eot_219,medium,ลมพายุที่พัดกระหน่ำตลอดคืนสงบลงตอนเช้า,FINISHED,relative clause resolved by complete predicate with time adjunct; weather context
+eot_220,medium,ซีรีส์ที่ทุกคนรอคอยปล่อยตอนจบไปเมื่อคืน,FINISHED,relative clause resolved by complete predicate; entertainment context
+eot_221,medium,ที่พักที่จองผ่านแอปยกเลิกฟรีได้ภายในวันนี้,FINISHED,relative clause resolved by complete predicate with deadline; travel context
+eot_222,medium,ท่อน้ำที่รั่วมาสามวันช่างมาซ่อมเรียบร้อยแล้ว,FINISHED,relative clause resolved by complete predicate; home context
+eot_223,medium,โครงการปลูกป่าที่ริเริ่มไว้ขยายไปอีกห้าจังหวัด,FINISHED,relative clause resolved by complete predicate; environment context
+eot_224,medium,งานบุญที่วัดจัดทุกปีปีนี้มีคนมาร่วมเยอะเป็นพิเศษ,FINISHED,relative clause resolved by complete predicate; community context
+eot_225,medium,ใบอนุญาตที่ยื่นขอไปสองเดือนก่อนอนุมัติแล้วครับ,FINISHED,"relative clause resolved by complete predicate, ends in ครับ; government context"
+eot_226,medium,ความสัมพันธ์ที่ห่างเหินไปพักหนึ่งกลับมาดีเหมือนเดิม,FINISHED,relative clause resolved by complete predicate; relationship context
+eot_227,medium,นกที่บาดเจ็บเก็บมาเลี้ยงบินได้อีกครั้งแล้ว,FINISHED,relative-object clause resolved by complete predicate; pets context
+eot_228,medium,ภาพวาดที่ทุ่มเทมาหลายเดือนเสร็จสมบูรณ์แบบ,FINISHED,relative clause resolved by complete predicate; hobby context
+eot_229,medium,งานเทศกาลดนตรีที่เลื่อนมาสองรอบจัดขึ้นจริงในที่สุด,FINISHED,relative clause resolved by complete predicate with ในที่สุด; festival context
+eot_230,medium,ข่าวลือที่แพร่สะพัดเมื่อวานได้รับการยืนยันแล้วค่ะ,FINISHED,"relative clause resolved by complete passive predicate, ends in ค่ะ; news context"
+eot_231,medium,ห้องนอนที่ลูกขอให้ทาสีใหม่เสร็จทันวันเกิดพอดี,FINISHED,relative clause resolved by complete predicate; family context
+eot_232,medium,เมนูพิเศษที่ร้านคิดค้นขายดีเกินคาดตั้งแต่วันแรก,FINISHED,relative clause resolved by complete predicate; food context
+eot_233,medium,ทีมงานที่ทำโปรเจกต์นี้ได้รับคำชมจากลูกค้าโดยตรง,FINISHED,relative-subject clause resolved by complete predicate; work context
+eot_234,medium,ทุนการศึกษาที่สมัครไปตั้งแต่ต้นปีประกาศผลแล้ว,FINISHED,relative clause resolved by complete predicate; school context
+eot_235,medium,ถนนที่ปิดซ่อมมาสามเดือนเปิดใช้งานได้ตามปกติแล้ว,FINISHED,relative clause resolved by complete predicate; transport context
+eot_236,medium,อาการแพ้ที่กวนใจมาตลอดสัปดาห์หายไปหลังเปลี่ยนยา,FINISHED,relative clause resolved by complete predicate with reason; health context
+eot_237,medium,บัญชีที่โดนแฮ็กเมื่อเดือนก่อนกู้คืนมาได้แล้ว,FINISHED,relative clause resolved by complete passive-origin predicate; technology context
+eot_238,medium,ของที่ส่งคืนร้านเพราะไซส์ไม่พอดีได้เงินคืนครบแล้ว,FINISHED,relative clause resolved by complete predicate; shopping context
+eot_239,medium,นักกีฬาที่พลาดโอลิมปิกครั้งก่อนได้โควตาลงแข่งรอบนี้,FINISHED,relative-subject clause resolved by complete predicate; sports context
+eot_240,medium,อุณหภูมิที่ร้อนจัดตลอดสัปดาห์เริ่มลดลงบ้างแล้ว,FINISHED,relative clause resolved by complete predicate; weather context
+eot_241,medium,หนังสือที่รอคอยภาคต่อมานานวางแผงแล้วเมื่อเช้านี้,FINISHED,relative clause resolved by complete predicate with time adjunct; entertainment context
+eot_242,medium,วีซ่าที่ยื่นขอสำหรับทริปนี้ผ่านเร็วกว่าที่คาดไว้มาก,FINISHED,relative clause resolved by complete comparative predicate; travel context
+eot_243,medium,สวนหลังบ้านที่ปล่อยรกมานานจัดใหม่จนสวยงาม,FINISHED,relative clause resolved by complete result-clause predicate; home context
+eot_244,medium,แม่น้ำที่เคยเน่าเสียเริ่มมีปลากลับมาอาศัยอยู่,FINISHED,relative clause resolved by complete predicate; environment context
+eot_245,medium,กลุ่มอาสาสมัครที่ตั้งขึ้นใหม่ช่วยเหลือคนไข้ได้เยอะมาก,FINISHED,relative-subject clause resolved by complete predicate; community context
+eot_246,medium,ระบบคิวที่สำนักงานเขตปรับใหม่ทำให้รอสั้นลงมาก,FINISHED,relative clause resolved by complete causal predicate; government context
+eot_247,medium,เพื่อนสนิทที่ทะเลาะกันหนักคืนดีกันได้ในที่สุด,FINISHED,relative-subject clause resolved by complete predicate with ในที่สุด; relationship context
+eot_248,medium,แมวจรที่เก็บมาเลี้ยงเริ่มคุ้นเคยกับทุกคนในบ้านแล้ว,FINISHED,relative clause resolved by complete predicate; pets context
+eot_249,medium,เพลงที่แต่งไว้ตั้งแต่ปีที่แล้วได้ปล่อยออกมาจริงๆ,FINISHED,"relative clause resolved by complete predicate, ends in จริงๆ; hobby context"
+eot_250,medium,ขบวนแห่ที่เตรียมงานมาทั้งปีผ่านไปด้วยความเรียบร้อย,FINISHED,relative clause resolved by complete predicate; festival context
+eot_251,medium,คลิปที่เป็นกระแสเมื่อสัปดาห์ก่อนเงียบหายไปแล้ว,FINISHED,relative clause resolved by complete predicate; news context
+eot_252,medium,รถยนต์คันที่ซ่อมมาสามรอบขับได้ปกติดีในที่สุด,FINISHED,relative clause resolved by complete predicate with ในที่สุด; transport context
+eot_253,medium,สัญญาเช่าที่ต่อรองมานานตกลงกันได้ราคาที่พอใจทั้งสองฝ่าย,FINISHED,relative clause resolved by complete predicate; finance/home context
+eot_254,medium,เว็บไซต์ที่ล่มไปเมื่อคืนกลับมาใช้งานได้ปกติแล้วค่ะ,FINISHED,"relative clause resolved by complete predicate, ends in ค่ะ; technology context"
+eot_255,medium,คิวผ่าตัดที่รอมานานในที่สุดก็ถึงคิวพอดีอาทิตย์นี้,FINISHED,relative clause resolved by complete predicate with ในที่สุดก็; health context
+eot_256,medium,งานแต่งงานที่วางแผนมาเป็นปีจัดออกมาสมบูรณ์แบบ,FINISHED,relative clause resolved by complete predicate; family context
+eot_257,medium,โค้ชที่ลาออกไปกลับมารับตำแหน่งเดิมอีกครั้ง,FINISHED,relative-subject clause resolved by complete predicate; sports context
+eot_258,medium,ปัญหาไฟดับที่กวนใจทั้งซอยแก้ไขเสร็จเมื่อบ่ายนี้,FINISHED,relative clause resolved by complete predicate with time adjunct; community context
+eot_259,medium,เมนูอาหารมังสวิรัติที่ลูกค้าเรียกร้องเพิ่มเข้าไปในเมนูแล้ว,FINISHED,relative clause resolved by complete predicate; food context
+eot_260,medium,บทความวิจัยที่ส่งไปตีพิมพ์ได้รับการตอบรับเรียบร้อย,FINISHED,relative clause resolved by complete passive predicate; school/work context
+eot_261,medium,สะพานลอยที่สร้างใหม่ช่วยให้ข้ามถนนปลอดภัยขึ้นมาก,FINISHED,relative clause resolved by complete causal predicate; transport context
+eot_262,medium,แผนการเกษียณที่วางไว้นานปรับให้เหมาะกับสถานการณ์ปัจจุบันแล้ว,FINISHED,relative clause resolved by complete predicate; finance context
+eot_263,medium,ต้นไม้ที่ปลูกไว้ตั้งแต่ลูกเกิดโตจนออกดอกครั้งแรก,FINISHED,relative clause resolved by complete result-clause predicate; family context
+eot_264,medium,ทีมแพทย์ที่ผ่าตัดต่อเนื่องแปดชั่วโมงเสร็จสิ้นด้วยความสำเร็จ,FINISHED,relative-subject clause resolved by complete predicate; health context
+eot_265,medium,งบประมาณที่เสนอไปตั้งแต่ต้นปีผ่านสภาเรียบร้อยแล้ว,FINISHED,relative clause resolved by complete predicate; government context
+eot_266,medium,คู่รักที่คบกันผ่านแอปหาคู่ตัดสินใจแต่งงานกันแล้ว,FINISHED,relative-subject clause resolved by complete predicate; relationship/technology context
+eot_267,medium,หัวหน้าทีมคนใหม่อาจจะ,NOT_FINISHED,modal อาจจะ left without its verb; work context
+eot_268,medium,แม่บอกว่าเหตุผลที่ห้ามไปเที่ยวคนเดียวเป็นเพราะ,NOT_FINISHED,"quotative ว่า nested with reason clause เพราะ, trailing; family context"
+eot_269,medium,คะแนนสอบที่ประกาศออกมาทำให้,NOT_FINISHED,causal ทำให้ left without its result clause; school context
+eot_270,medium,รถไฟที่ล่าช้ามาสองชั่วโมงถูก,NOT_FINISHED,passive marker ถูก left without its verb; transport context
+eot_271,medium,ผลเอกซเรย์ที่ออกมาวันนี้น่าจะ,NOT_FINISHED,modal น่าจะ left without its verb; health context
+eot_272,medium,เพจนี้มีวิธีการโปรโมทที่แตกต่างจากเพจอื่นตรงที่,NOT_FINISHED,comparative clause ตรงที่ left without its content; social media context
+eot_273,medium,ข้อดีของการลงทุนแบบนี้มีหลายอย่างเช่น,NOT_FINISHED,enumerator เช่น left without its list items; finance context
+eot_274,medium,แอปนี้ถูกออกแบบมาเพื่อ,NOT_FINISHED,purpose clause เพื่อ left without its object; technology context
+eot_275,medium,พนักงานขายอธิบายว่าโปรโมชั่นนี้ใช้ได้เฉพาะ,NOT_FINISHED,"quotative ว่า nested with a limiting clause เฉพาะ, trailing; shopping context"
+eot_276,medium,นักกีฬาคนนี้ควรจะ,NOT_FINISHED,modal ควรจะ left without its verb; sports context
+eot_277,medium,กรมอุตุฯประกาศว่าพายุลูกนี้จะ,NOT_FINISHED,quotative ว่า left without its predicate; weather context
+eot_278,medium,เหตุผลที่คอนเสิร์ตรอบนี้ถูกยกเลิกคือ,NOT_FINISHED,"topic clause ending in คือ, awaiting complement; entertainment context"
+eot_279,medium,แพ็คเกจทัวร์นี้ดีกว่าที่อื่นตรงที่,NOT_FINISHED,comparative clause ตรงที่ left without its content; travel context
+eot_280,medium,ผู้รับเหมาที่จ้างมาต่อเติมบ้านถูก,NOT_FINISHED,relative clause + passive marker ถูก left without its verb; home context
+eot_281,medium,นักวิจัยพบว่าปะการังในบริเวณนี้,NOT_FINISHED,quotative พบว่า left without its predicate; environment context
+eot_282,medium,สิ่งที่ชุมชนต้องการมากที่สุดตอนนี้ได้แก่,NOT_FINISHED,enumerator ได้แก่ left without its list items; community context
+eot_283,medium,นโยบายใหม่นี้อาจจะส่งผลกระทบต่อ,NOT_FINISHED,modal อาจจะ with dangling object of ต่อ; government context
+eot_284,medium,สิ่งที่ทำให้ความสัมพันธ์นี้พังคือ,NOT_FINISHED,"topic clause ending in คือ, awaiting complement; relationship context"
+eot_285,medium,สัตวแพทย์วินิจฉัยว่าอาการของมัน,NOT_FINISHED,quotative ว่า left without its predicate; pets context
+eot_286,medium,ข้อแตกต่างระหว่างการวาดสีน้ำกับสีอะคริลิกอยู่ที่,NOT_FINISHED,comparative clause อยู่ที่ left without its content; hobby context
+eot_287,medium,การจัดงานปีนี้ต้อง,NOT_FINISHED,modal-verb-less ต้อง left without its verb; festival context
+eot_288,medium,สำนักข่าวหลายแห่งรายงานตรงกันว่า,NOT_FINISHED,quotative ว่า left without its content; news context
+eot_289,medium,พี่สาวตัดสินใจย้ายออกจากบ้านเพราะ,NOT_FINISHED,"reason clause เพราะ nested in a complex sentence, trailing; family context"
+eot_290,medium,เชฟอธิบายเคล็ดลับของเมนูนี้ว่า,NOT_FINISHED,quotative ว่า left without its content; food context
+eot_291,medium,สาเหตุที่โปรเจกต์ล่าช้าไม่ได้มีแค่เรื่องเดียวแต่รวมถึง,NOT_FINISHED,enumerator รวมถึง left without its list items; work context
+eot_292,medium,นักเรียนที่สอบผ่านทุกวิชาจะได้รับ,NOT_FINISHED,relative clause + dangling object of ได้รับ; school context
+eot_293,medium,ค่าโดยสารรถไฟฟ้าที่ปรับขึ้นทำให้ผู้โดยสารบางส่วน,NOT_FINISHED,causal ทำให้ with dangling subject-verb; transport context
+eot_294,medium,แพทย์แนะนำว่าผู้ป่วยกลุ่มนี้ควร,NOT_FINISHED,"quotative ว่า nested with modal ควร, trailing; health context"
+eot_295,medium,อินฟลูเอนเซอร์คนนี้แตกต่างจากคนอื่นตรงที่,NOT_FINISHED,comparative clause ตรงที่ left without its content; social media context
+eot_296,medium,ธนาคารชี้แจงว่าค่าธรรมเนียมที่เพิ่มขึ้นเป็นเพราะ,NOT_FINISHED,"quotative ว่า nested with reason เพราะ, trailing; finance context"
+eot_297,medium,ผู้เชี่ยวชาญเตือนว่าการอัพเดตครั้งนี้อาจ,NOT_FINISHED,"quotative ว่า nested with modal อาจ, trailing; technology context"
+eot_298,medium,เหตุผลที่สินค้าชิ้นนี้ขายดีที่สุดคือ,NOT_FINISHED,"topic clause ending in คือ, awaiting complement; shopping context"
+eot_299,medium,กรรมการตัดสินว่าการเล่นครั้งนี้,NOT_FINISHED,quotative ว่า left without its predicate; sports context
+eot_300,medium,นักอุตุนิยมวิทยาคาดการณ์ว่าอุณหภูมิจะ,NOT_FINISHED,quotative ว่า left without its predicate; weather context
+eot_301,medium,จุดเด่นของภาพยนตร์เรื่องนี้อยู่ที่,NOT_FINISHED,comparative clause อยู่ที่ left without its content; entertainment context
+eot_302,medium,ไกด์ท้องถิ่นแนะนำว่าช่วงเวลาที่ดีที่สุดในการไปคือ,NOT_FINISHED,quotative ว่า nested with topic clause ending in คือ; travel context
+eot_303,medium,ปัญหาหลักของบ้านหลังนี้นอกจากเรื่องน้ำรั่วแล้วยังมี,NOT_FINISHED,correlative นอกจาก...แล้วยัง left without its second item; home context
+eot_304,medium,องค์กรอนุรักษ์รายงานว่าจำนวนสัตว์ป่าในเขตนี้,NOT_FINISHED,quotative ว่า left without its predicate; environment context
+eot_305,medium,กิจกรรมที่ชุมชนจัดขึ้นเพื่อ,NOT_FINISHED,relative clause + purpose เพื่อ left without its object; community context
+eot_306,medium,เจ้าหน้าที่ชี้แจงว่าความล่าช้าในการออกเอกสารเกิดจาก,NOT_FINISHED,"quotative ว่า nested with causal เกิดจาก, trailing; government context"
+eot_307,medium,นักจิตวิทยาอธิบายว่าความขัดแย้งแบบนี้มักจะ,NOT_FINISHED,"quotative ว่า nested with modal มักจะ, trailing; relationship context"
+eot_308,medium,เจ้าของเก่าทิ้งมันไว้เพราะ,NOT_FINISHED,"reason clause เพราะ nested in a complex sentence, trailing; pets context"
+eot_309,medium,สิ่งที่ทำให้งานอดิเรกนี้แตกต่างจากคนอื่นคือ,NOT_FINISHED,"topic clause ending in คือ, awaiting complement; hobby context"
+eot_310,medium,ผู้จัดงานเทศกาลนี้ต้องรับมือกับ,NOT_FINISHED,modal ต้อง with dangling object of รับมือกับ; festival context
+eot_311,medium,ผู้เชี่ยวชาญด้านกฎหมายให้ความเห็นว่ากรณีนี้,NOT_FINISHED,quotative ว่า left without its predicate; news context
+eot_312,medium,ญาติผู้ใหญ่ในบ้านมองว่าการตัดสินใจครั้งนี้,NOT_FINISHED,quotative มองว่า left without its predicate; family context
+eot_313,medium,ร้านนี้แตกต่างจากร้านอื่นในละแวกเดียวกันตรงที่,NOT_FINISHED,comparative clause ตรงที่ left without its content; food context
+eot_314,medium,HRแจ้งว่าพนักงานที่ทำงานเกินหนึ่งปีจะได้รับ,NOT_FINISHED,quotative ว่า nested with dangling object of ได้รับ; work context
+eot_315,medium,อาจารย์ที่ปรึกษาแนะนำว่าหัวข้อวิจัยนี้ควร,NOT_FINISHED,"quotative ว่า nested with modal ควร, trailing; school context"
+eot_316,medium,ผู้ว่าฯกล่าวว่าโครงการรถไฟฟ้าสายใหม่จะ,NOT_FINISHED,quotative ว่า left without its predicate; transport context
+eot_317,medium,ผลการศึกษาชี้ว่าพฤติกรรมการนอนดึกส่งผลต่อ,NOT_FINISHED,quotative ชี้ว่า nested with dangling object of ส่งผลต่อ; health context
+eot_318,medium,แพลตฟอร์มนี้ปรับอัลกอริทึมใหม่ทำให้โพสต์บางประเภท,NOT_FINISHED,causal ทำให้ with dangling subject-verb; social media context
+eot_319,medium,ที่ปรึกษาการเงินแนะนำว่าก่อนลงทุนควร,NOT_FINISHED,"quotative ว่า nested with modal ควร, trailing; finance context"
+eot_320,medium,นักพัฒนาชี้แจงว่าบั๊กที่เกิดขึ้นมีสาเหตุมาจาก,NOT_FINISHED,"quotative ว่า nested with causal มาจาก, trailing; technology context"
+eot_321,medium,ลูกค้าหลายคนบ่นว่าระบบสั่งซื้อออนไลน์,NOT_FINISHED,quotative บ่นว่า left without its predicate; shopping context
+eot_322,medium,โค้ชยอมรับว่าความพ่ายแพ้ครั้งนี้เป็นเพราะ,NOT_FINISHED,"quotative ยอมรับว่า nested with reason เพราะ, trailing; sports context"
+eot_323,medium,หน่วยงานเตือนภัยแจ้งว่าพื้นที่เสี่ยงภัยน้ำท่วมได้แก่,NOT_FINISHED,"quotative ว่า nested with enumerator ได้แก่, trailing; weather context"
+eot_324,medium,ผู้นำชุมชนเสนอว่าทางแก้ปัญหานี้ควรจะ,NOT_FINISHED,"quotative เสนอว่า nested with modal ควรจะ, trailing; community context"
+eot_325,hard,จะลาออกหรือไม่ลาออกก็เป็นสิทธิ์ของแต่ละคน,FINISHED,"complete permissive construction จะ...หรือไม่...ก็, closed despite ก็; work context"
+eot_326,hard,ของกินเล่นแถวนี้ก็มีลูกชิ้นปิ้ง ข้าวเหนียวหมูปิ้ง ส้มตำ เป็นต้น,FINISHED,enumeration closed by เป็นต้น; not left open despite comma-like listing; food context
+eot_327,hard,จะเรียนต่อหรือทำงานก่อนก็แล้วแต่ความพร้อมของแต่ละคน,FINISHED,"complete permissive construction, closed by แล้วแต่; school context"
+eot_328,hard,จะไปทำไมให้เสียเวลา ในเมื่อนั่งรถไฟฟ้าไปได้ในสิบนาที,FINISHED,rhetorical question fully resolved by its own ในเมื่อ reason clause; transport context
+eot_329,hard,กินยาก็ได้ ไม่กินก็ได้ แล้วแต่ว่าอาการหนักแค่ไหน,FINISHED,"complete permissive construction ก็ได้...ก็ได้, closed; health context"
+eot_330,hard,จะโพสต์อะไรก็เรื่องของเขา ไม่เห็นต้องไปยุ่ง,FINISHED,"complete dismissive construction, closed despite topicalized จะ...ก็; social media context"
+eot_331,hard,ค่าใช้จ่ายประจำเดือนมีหลายอย่าง อาทิ ค่าเช่ากับค่าน้ำค่าไฟ,FINISHED,"illustrative list introduced by อาทิ is inherently closed, not exhaustive-but-cut-off; finance context"
+eot_332,hard,จะอัพเดตตอนนี้หรือรอพรุ่งนี้ก็ได้เหมือนกัน,FINISHED,"complete permissive construction, closed by ก็ได้เหมือนกัน; technology context"
+eot_333,hard,ของใช้ในบ้านที่ต้องซื้อเพิ่มก็มีสบู่ ยาสีฟัน ผงซักฟอก ฯลฯ,FINISHED,enumeration closed by ฯลฯ; list is not left open; shopping context
+eot_334,hard,แพ้ก็แพ้ไป อย่างน้อยก็ได้ประสบการณ์,FINISHED,"complete resigned-dismissive construction, closed by อย่างน้อยก็; sports context"
+eot_335,hard,จะพกร่มไปทำไม ในเมื่อพยากรณ์บอกว่าฝนไม่ตกทั้งวัน,FINISHED,rhetorical question fully resolved by its own ในเมื่อ reason clause; weather context
+eot_336,hard,ดูจบแล้วจะชอบหรือไม่ชอบก็บอกตรงๆได้เลย,FINISHED,complete permissive construction resolved into a direct instruction; entertainment context
+eot_337,hard,สถานที่ท่องเที่ยวแถวนั้นก็มีวัด ตลาดเช้า น้ำตก เป็นต้น,FINISHED,enumeration closed by เป็นต้น; travel context
+eot_338,hard,จะทาสีห้องเป็นสีอะไรก็แล้วแต่ใจคนอยู่,FINISHED,"complete permissive construction, closed by แล้วแต่ใจ; home context"
+eot_339,hard,ต่างคนต่างทิ้งขยะกันไปเรื่อย ไม่มีใครยอมรับผิดชอบเลย,FINISHED,"complete critical statement, closed despite topicalized ต่างคนต่าง structure; environment context"
+eot_340,hard,จะช่วยมากช่วยน้อยก็ยังดีกว่าไม่ช่วยเลย,FINISHED,complete comparative-resolved construction; community context
+eot_341,hard,จะยื่นเรื่องออนไลน์หรือไปที่สำนักงานก็ได้ทั้งคู่,FINISHED,"complete permissive construction, closed by ก็ได้ทั้งคู่; government context"
+eot_342,hard,จะคบกันต่อหรือเลิกกันก็ต้องคุยกันให้ชัดเจนก่อน,FINISHED,complete construction resolved into a concrete instruction despite จะ...หรือ...ก็ framing; relationship context
+eot_343,hard,เลี้ยงหมาเลี้ยงแมวก็เหนื่อยพอกัน แค่เหนื่อยคนละแบบ,FINISHED,"complete comparative statement, closed; pets context"
+eot_344,hard,งานฝีมือแบบนี้ต้องใช้อุปกรณ์หลายอย่าง เช่น กรรไกร กาว กระดาษสี,FINISHED,illustrative list introduced by เช่น is inherently closed; hobby context
+eot_345,hard,จะไปเที่ยวงานปีใหม่ที่ไหนก็สนุกได้เหมือนกันถ้าไปกับคนที่ใช่,FINISHED,complete construction resolved by a conditional clause; festival context
+eot_346,hard,เชื่อหรือไม่เชื่อข่าวนี้ก็ควรตรวจสอบแหล่งที่มาก่อน,FINISHED,"complete construction resolved into advice, closed despite เชื่อ...หรือไม่...ก็ framing; news context"
+eot_347,hard,จะเป็นลูกคนโตหรือคนเล็กก็มีความกดดันคนละแบบ,FINISHED,"complete comparative statement, closed despite จะ...หรือ...ก็ framing; family context"
+eot_348,hard,จะกินเผ็ดได้หรือไม่ได้ก็สั่งบอกพ่อครัวได้เลย,FINISHED,complete permissive construction resolved into an instruction; food context
+eot_349,hard,งานนี้จะเสร็จช้าหรือเร็วก็ขึ้นอยู่กับว่าทุกคนร่วมมือกันแค่ไหน,FINISHED,complete construction resolved by ขึ้นอยู่กับ clause; work context
+eot_350,hard,จะติวเข้มแค่ไหนก็ไม่มีประโยชน์ถ้าไม่ยอมอ่านเอง,FINISHED,complete concessive-resolved construction; school context
+eot_351,hard,จะขับรถไปเองหรือนั่งรถสาธารณะก็ถึงที่หมายเวลาใกล้เคียงกัน,FINISHED,complete permissive construction resolved by a specific claim; transport context
+eot_352,hard,จะพักผ่อนมากแค่ไหนก็ไม่ช่วยถ้ายังเครียดสะสม,FINISHED,complete concessive-resolved construction; health context
+eot_353,hard,ไม่ว่าใครจะคอมเมนต์แง่ลบแค่ไหนก็ไม่มีผลกับเขาแล้ว,FINISHED,"complete dismissive construction ไม่ว่า...ก็, closed; social media context"
+eot_354,hard,จะเก็บเงินเก่งแค่ไหนก็ไม่พอใช้ถ้ารายจ่ายเกินรายรับ,FINISHED,complete concessive-resolved construction; finance context
+eot_355,hard,จะใช้มือถือรุ่นไหนก็ทำงานได้เหมือนกันถ้าโหลดแอปที่จำเป็นครบ,FINISHED,complete permissive construction resolved by a conditional clause; technology context
+eot_356,hard,ราคาแพงหรือถูกไม่สำคัญเท่ากับของดีมีคุณภาพ,FINISHED,"complete comparative statement, not a ก็-construction; shopping context"
+eot_357,hard,แพ้ทีมนี้ไม่แปลก เพราะเขาเป็นแชมป์เก่าติดต่อกันสามปี,FINISHED,complete statement resolved by its own เพราะ reason clause; sports context
+eot_358,hard,หนาวขนาดนี้ก็ยังดีกว่าปีที่แล้วที่หนาวจนหิมะตก,FINISHED,"complete comparative statement, closed despite ก็ยัง framing; weather context"
+eot_359,hard,จะดูหนังแนวไหนก็สนุกได้ถ้าเลือกดูกับเพื่อนที่คุยกันถูกคอ,FINISHED,complete permissive construction resolved by a conditional clause; entertainment context
+eot_360,hard,ไปคนเดียวหรือไปเป็นกลุ่มก็มีข้อดีข้อเสียต่างกันไป,FINISHED,"complete comparative statement, closed; travel context"
+eot_361,hard,จะซื้อบ้านหรือเช่าบ้านก็ต้องดูฐานะการเงินตัวเองก่อน,FINISHED,complete permissive construction resolved into advice; home context
+eot_362,hard,ใครจะช่วยงานได้มากได้น้อยไม่สำคัญเท่าความตั้งใจ,FINISHED,"complete comparative statement, not a ก็-construction; community context"
+eot_363,hard,รายงานประจำไตรมาสที่ต้องนำเสนอมีทั้งยอดขาย กำไร ต้นทุน กับ,NOT_FINISHED,enumeration left hanging after conjunction กับ; work context
+eot_364,hard,ยิ่งพยายามเข้าใจกันมากเท่าไหร่ ความสัมพันธ์ในบ้านกลับ,NOT_FINISHED,correlative ยิ่ง...เท่าไหร่ left without its resolution; family context
+eot_365,hard,การที่จะสอบผ่านวิชานี้ได้นักเรียนจำเป็นต้อง,NOT_FINISHED,nominalized purpose clause การที่จะ left without its resolving verb; school context
+eot_366,hard,มีข่าวว่าเส้นทางรถไฟฟ้าสายใหม่จะผ่านทั้งย่านธุรกิจและ,NOT_FINISHED,nested quotative + enumeration left hanging after และ; transport context
+eot_367,hard,ยิ่งอายุมากขึ้นเท่าไหร่ ความเสี่ยงต่อโรคหัวใจก็ยิ่ง,NOT_FINISHED,correlative ยิ่ง...เท่าไหร่...ก็ยิ่ง left without its final adjective/verb; health context
+eot_368,hard,เพจนี้ดังกว่าเพจอื่นตรงที่มีวิธีการเล่าเรื่องที่,NOT_FINISHED,"comparative ตรงที่ nested with a further relative clause ที่, trailing; social media context"
+eot_369,hard,การที่จะวางแผนเกษียณให้มั่นคงได้จำเป็นต้องคำนึงถึง,NOT_FINISHED,nominalized clause การที่จะ with dangling object of คำนึงถึง; finance context
+eot_370,hard,นักพัฒนากล่าวในงานแถลงข่าวว่าฟีเจอร์ใหม่นี้จะรองรับทั้งภาษาไทยและ,NOT_FINISHED,deeply nested quotative + enumeration left hanging after และ; technology context
+eot_371,hard,สินค้าที่ลดราคาช่วงนี้มีทั้งเสื้อผ้า รองเท้า กระเป๋า และ,NOT_FINISHED,enumeration left hanging after conjunction และ; shopping context
+eot_372,hard,ยิ่งฝึกซ้อมหนักมากเท่าไหร่ โอกาสได้รับบาดเจ็บก็,NOT_FINISHED,correlative ยิ่ง...เท่าไหร่...ก็ left without its resolving adjective; sports context
+eot_373,hard,กรมอุตุนิยมวิทยาระบุว่าพายุลูกนี้มีความรุนแรงมากกว่าปีที่แล้วตรงที่,NOT_FINISHED,nested quotative + comparative ตรงที่ left hanging; weather context
+eot_374,hard,การที่จะทำให้ภาพยนตร์เรื่องหนึ่งประสบความสำเร็จได้ต้องอาศัย,NOT_FINISHED,nominalized clause การที่จะ with dangling object of อาศัย; entertainment context
+eot_375,hard,ไกด์นำเที่ยวอธิบายว่าสถานที่แห่งนี้มีความพิเศษตรงที่,NOT_FINISHED,nested quotative + comparative ตรงที่ left hanging; travel context
+eot_376,hard,ของตกแต่งบ้านสไตล์มินิมอลที่กำลังนิยมมีทั้งเฟอร์นิเจอร์ไม้ โทนสีขาว และ,NOT_FINISHED,enumeration left hanging after conjunction และ; home context
+eot_377,hard,ยิ่งตัดไม้ทำลายป่ามากเท่าไหร่ ผลกระทบต่อสัตว์ป่าก็,NOT_FINISHED,correlative ยิ่ง...เท่าไหร่...ก็ left without its resolving predicate; environment context
+eot_378,hard,การที่จะทำให้ชุมชนเข้มแข็งได้ทุกคนต้องร่วมมือกันใน,NOT_FINISHED,nominalized clause การที่จะ with dangling object of ใน; community context
+eot_379,hard,เจ้าหน้าที่แถลงว่ามาตรการใหม่นี้ครอบคลุมทั้งเรื่องภาษี สวัสดิการ และ,NOT_FINISHED,nested quotative + enumeration left hanging after และ; government context
+eot_380,hard,นักจิตวิทยาชี้ว่าคู่รักที่สื่อสารกันดีมักจะแตกต่างจากคู่อื่นตรงที่,NOT_FINISHED,deeply nested quotative + comparative ตรงที่ left hanging; relationship context
+eot_381,hard,สัตวแพทย์อธิบายว่าอาการของโรคนี้มีทั้งซึม เบื่ออาหาร และ,NOT_FINISHED,nested quotative + enumeration left hanging after และ; pets context
+eot_382,hard,ยิ่งฝึกเล่นดนตรีมานานเท่าไหร่ ความไวในการอ่านโน้ตก็,NOT_FINISHED,correlative ยิ่ง...เท่าไหร่...ก็ left without its resolving predicate; hobby context
+eot_383,hard,การที่จะจัดงานเทศกาลระดับประเทศให้สำเร็จต้องประสานงานกับ,NOT_FINISHED,nominalized clause การที่จะ with dangling object of ประสานงานกับ; festival context
+eot_384,hard,ผู้สื่อข่าวรายงานสดจากที่เกิดเหตุว่าสถานการณ์ตอนนี้,NOT_FINISHED,nested quotative left without its predicate; news context
+eot_385,hard,พี่น้องในบ้านนี้ต่างจากครอบครัวอื่นตรงที่,NOT_FINISHED,comparative ตรงที่ left hanging; family context
+eot_386,hard,เชฟระดับมิชลินอธิบายว่าเทคนิคการทำซอสนี้ซับซ้อนกว่าสูตรทั่วไปตรงที่,NOT_FINISHED,deeply nested quotative + comparative ตรงที่ left hanging; food context
+eot_387,hard,ยิ่งบริษัทขยายตัวเร็วมากเท่าไหร่ ระบบจัดการภายในก็ยิ่งต้อง,NOT_FINISHED,correlative ยิ่ง...เท่าไหร่...ก็ยิ่ง left without its resolving verb; work context
+eot_388,hard,อาจารย์ใหญ่แถลงในที่ประชุมผู้ปกครองว่านโยบายใหม่จะเริ่มใช้กับทั้งนักเรียนชั้นประถมและ,NOT_FINISHED,deeply nested quotative + enumeration left hanging after และ; school context
+eot_389,hard,การที่จะแก้ปัญหารถติดในกรุงเทพได้อย่างยั่งยืนต้องพัฒนาทั้งระบบขนส่งสาธารณะและ,NOT_FINISHED,nominalized clause การที่จะ nested with enumeration left hanging after และ; transport context
+eot_390,hard,ยิ่งเริ่มรักษาเร็วเท่าไหร่ โอกาสหายขาดก็,NOT_FINISHED,correlative ยิ่ง...เท่าไหร่...ก็ left without its resolving predicate; health context
+eot_391,hard,อัลกอริทึมของแพลตฟอร์มนี้ต่างจากคู่แข่งตรงที่ให้ความสำคัญกับ,NOT_FINISHED,comparative ตรงที่ with dangling object of ให้ความสำคัญกับ; social media context
+eot_392,hard,นักวิเคราะห์กล่าวในบทสัมภาษณ์ว่าตลาดหุ้นช่วงนี้ผันผวนเพราะ,NOT_FINISHED,nested quotative + reason เพราะ left hanging; finance context
+eot_393,hard,การที่จะพัฒนาปัญญาประดิษฐ์ให้ปลอดภัยต้องคำนึงถึงทั้งเรื่องจริยธรรมและ,NOT_FINISHED,nominalized clause การที่จะ nested with enumeration left hanging after และ; technology context
+eot_394,hard,ยิ่งใกล้เทศกาลลดราคามากเท่าไหร่ คนที่มาต่อคิวก็,NOT_FINISHED,correlative ยิ่ง...เท่าไหร่...ก็ left without its resolving predicate; shopping context
+eot_395,hard,โค้ชอธิบายในการแถลงข่าวว่ากลยุทธ์ที่ใช้ในนัดนี้แตกต่างจากนัดก่อนตรงที่,NOT_FINISHED,deeply nested quotative + comparative ตรงที่ left hanging; sports context
+eot_396,hard,การที่จะเตรียมรับมือกับพายุลูกนี้ประชาชนควร,NOT_FINISHED,nominalized clause การที่จะ with dangling modal ควร; weather context
+eot_397,hard,นักวิจารณ์ภาพยนตร์ให้ความเห็นว่าหนังเรื่องนี้ดีกว่าภาคแรกตรงที่,NOT_FINISHED,nested quotative + comparative ตรงที่ left hanging; entertainment context
+eot_398,hard,แพ็คเกจทัวร์พรีเมียมมีสิ่งอำนวยความสะดวกทั้งรถรับส่งส่วนตัว มัคคุเทศก์เฉพาะ และ,NOT_FINISHED,enumeration left hanging after conjunction และ; travel context
+eot_399,hard,ยิ่งบ้านอยู่ใกล้ถนนใหญ่มากเท่าไหร่ ราคาก็,NOT_FINISHED,correlative ยิ่ง...เท่าไหร่...ก็ left without its resolving predicate; home context
+eot_400,hard,ผู้นำชุมชนอธิบายในที่ประชุมว่าโครงการนี้จะเป็นประโยชน์ต่อทั้งผู้สูงอายุ เด็ก และ,NOT_FINISHED,deeply nested quotative + enumeration left hanging after และ; community context
